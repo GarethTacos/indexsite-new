@@ -1,0 +1,4 @@
+{
+  "allowScripts": ["npm:esbuild@0.27.7", "npm:svelte-preprocess@6.0.3"]
+  "nodeModulesDir": "manual"
+}

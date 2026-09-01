@@ -31,8 +31,8 @@ onMount(() => {
 <div id="header" style="text-align: center;"width="100%">
 
     <br/>
-    <h1 style="background-color: white; font-size: clamp(2rem, 6vw + 1rem, 5rem); opacity: .75;">{title}</h1>
-    <h2 style="background-color: white; font-size: clamp(1.5rem, 4vw + 1rem, 3rem); opacity: .75;">{sub}</h2>
+    <h1 style="background-color: #1e1e2e; font-size: clamp(2rem, 6vw + 1rem, 5rem); opacity: .75;">{title}</h1>
+    <h2 style="background-color: #1e1e2e; font-size: clamp(1.5rem, 4vw + 1rem, 3rem); opacity: .75;">{sub}</h2>
     </div>
 
 <div id="stfu-button-cont">

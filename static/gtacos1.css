@@ -1,0 +1,122 @@
+#header{
+    /* to migrate this over to the actual header component lulz*/
+ background-image: url("/indexsite-new/images/frutigerwaternight.jpeg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  height: 82vh;
+  /*color: white;*/
+  font-family: 'Fraunces', serif;
+}
+#content{
+font-family: 'Noto Sans', sans-serif;
+}
+body{
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+}
+a:link {
+    color: #74c7ec;
+}
+a:visited {
+    color: #a6e3a1;
+}
+
+a:hover{
+    color: #89dceb;
+}
+a:visited:hover{
+    color: #94e2d5
+}
+a:active{
+    color: #585b70;
+}
+#stfu-button-cont {
+    display: flex; 
+    position: fixed; /* Makes it stay put on screen, ignores scrolling */
+    top: 0.6em; /* Distance from the top of the browser window */
+    left: 0.8em; /* Distance from the right of the browser window */
+    z-index: 1000; /* Ensures it stays above other content */
+    font-size: 1.1250em;
+}
+button {
+  /* The "Pill" Shape */
+  padding: 10px 30px;
+  font-family: "Arial", sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+
+  /* The 2008 Glossy Gradient */
+  background: linear-gradient(
+    to bottom,
+    #ffffff 0%,    /* Top highlight */
+    #e2e2e2 50%,   /* Middle light */
+    #bcbcbc 51%,   /* The "Hard Edge" reflection line */
+    #d5d5d5 100%   /* Bottom shadow */
+  );
+
+  /* Border and Text */
+  border: 1px solid #707070;
+  color: #333;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.8); /* Text lift */
+
+  /* Depth */
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 1), /* Inner shine */
+    0 2px 3px rgba(0, 0, 0, 0.2);          /* Drop shadow */
+}
+
+button:active {
+  /* Pressed down look */
+  background: linear-gradient(to bottom, #aaaaaa, #cccccc);
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.3);
+}
+.wonkzbar {
+  /* Basic Shape */
+  padding: 8px 12px;
+/* Less rounded than the button for that "form" look */
+  font-family: "Arial", sans-serif;
+  font-size: 14px;
+  outline: none;
+
+  /* The "Recessed" Border */
+  border: 1px solid #999;
+  border-top-color: #666; /* Darker top border creates depth */
+
+  /* The Glossy Interior */
+  background: #ffffff;
+  background: linear-gradient(to bottom, #e2e2e2 0%, #ffffff 15%);
+
+  /* Inner Shadow for "In-set" look */
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.1);
+
+  transition: all 0.2s ease-in-out;
+}
+
+/* The classic 2008 Blue Focus Glow */
+.wonkzbar:focus {
+  border-color: #7db9e8;
+  box-shadow:
+    inset 0 1px 2px rgba(0, 0, 0, 0.1),
+    0 0 5px rgba(125, 185, 232, 0.6); /* Soft blue outer glow */
+}
+/* Apply this to your existing styles */
+.wonkzbar {
+    margin-bottom: 15px; /* Spacing between inputs */
+    display: block;      /* Ensures it takes up the full width/line */
+    margin-left: auto;   /* Centers the block if not using flex */
+    margin-right: auto;
+}
+
+.login-group {
+    margin: 30px 0;      /* Heavy spacing above and below the login section */
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    color: #666;
+}

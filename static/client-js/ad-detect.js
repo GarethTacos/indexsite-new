@@ -4,6 +4,7 @@ function sleep(ms) {
 function randint(min, max) {
   return Math.floor(Math.random() * (max - min + 1)) + min;
 }
+
 const songs = [
   { src: ['/indexsite-new/audio/music/Wii%20Shop%20Bossa%20Nova%20Cover%20(128%20kbps).mp3'] },
   { src: ['/indexsite-new/audio/music/Roblox%203008%20OST%20-%20Friday%20Theme%20(128%20kbps).mp3'] },
@@ -17,8 +18,8 @@ const songs = [
   { src: ['/indexsite-new/audio/sfx/Electricity%20spark%20sound%20effects%20HQ%20(128%20kbps).mp3'] },
   { src: ['/indexsite-new/audio/sfx/Hard%20Drive%20Sound%20Effect%20(128%20kbps).mp3'] },
   { src: ['/indexsite-new/audio/sfx/Metal%20pipe%20falling%20sound%20effect%20but%20it%E2%80%99s%20more%20violent%20(128%20kbps).mp3'] },
-  { src: ['/indexsite-new/audio/sfx/Tom%20Screaming%20Sound%20Effect%20(From%20Tom%20and%20Jerry)%20(128%20kbps).mp3'],
-    src: ['/indexsite-new/audio/music/Electro%20World.mp3']}
+  { src: ['/indexsite-new/audio/sfx/Tom%20Screaming%20Sound%20Effect%20(From%20Tom%20and%20Jerry)%20(128%20kbps).mp3']},
+      {  src: ['/indexsite-new/audio/music/Electro%20World.mp3']}
 ];
 
 let playedSongs = [];
