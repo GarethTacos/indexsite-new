@@ -1,0 +1,1 @@
+import{E as e,H as t,S as n,c as r,h as i,m as a,p as o,s,u as c}from"../chunks/DFmhwJTe.js";import"../chunks/xihTtKlq.js";var l=``+new URL(`../assets/favicon.BGhIGhX-.png`,import.meta.url).href,u=i(`<link rel="icon"/>`);function d(i,d){var f=a();r(`12qhfyh`,e=>{var t=u();n(()=>s(t,`href`,l)),o(e,t)});var p=e(f);c(p,()=>d.children??t),o(i,f)}export{d as component};
