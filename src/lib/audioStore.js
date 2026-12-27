@@ -13,7 +13,7 @@ export const stfuState = writable(1);
 export const stfuButtonSrc = writable(''); // Store the dynamic image source
 
 // --- PERSISTENT MUSIC VARIABLES ---
-export const playedSongs = [];
+export let playedSongs = [];
 export let currentSongIndex = -1;
 export let jukebox = null;
 
@@ -48,7 +48,7 @@ export async function playNextRandomSong() {
   if (!browser) return; // Only run on client
 
   let $stfuState;
-  stfuState.subscribe(value => {console.log(value); $stfuState = value})(); // Get current state
+  //stfuState.subscribe(value => {console.log(value); $stfuState = value})(); // Get current state
 
   // redundant and causes problems if ($stfuState === 1) return;
 
